@@ -1,0 +1,4 @@
+$kind: collection
+description: this is vechile testing
+variables:
+  baseUrl: "{{baseUrl}}"

@@ -1,0 +1,5 @@
+name: Mock Environment
+values:
+  - key: baseUrl
+    value: https://3092e3e4-199c-4b99-8814-6311a55999fe.mock.pstmn.io
+color: 60

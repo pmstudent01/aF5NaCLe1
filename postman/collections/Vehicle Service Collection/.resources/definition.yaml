@@ -1,0 +1,10 @@
+$kind: collection
+description: this is vechile testing
+variables:
+  baseUrl: "{{baseUrl}}"
+auth:
+  - id: d81abdc3-6f32-424f-988a-5d31521b33ef
+    type: apikey
+    name: apikey auth
+    credentials:
+      key: X-API-Key

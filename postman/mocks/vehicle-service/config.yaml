@@ -1,0 +1,15 @@
+id: 01a23674-7903-728d-a427-39f95d97c216
+version: 1
+name: Vehicle Service Local Mock
+slug: vehicle-service
+enableSession: true
+protocol: http
+port: 4500
+autoRestartOnChange: true
+logging:
+  level: verbose
+  showBody: true
+scenarios:
+  - name: default
+    path: ./default.js
+    default: true

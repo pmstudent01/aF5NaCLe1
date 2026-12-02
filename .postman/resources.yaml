@@ -1,0 +1,20 @@
+# Use this workspace to collaborate
+workspace:
+  id: 2e4e0afb-c159-4814-b8ee-51f60ffec67a
+
+localResources:
+  specs:
+    - ./../C:/Users/mercury/Desktop/aF5NaCLe1/postman/specs/Vehicle Service Spec/index.yaml
+resourceNameMappings:
+  specs:
+    - ../postman/specs/Vehicle Service Spec/index.yaml: Vehicle Service Spec
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+cloudResources:
+  collections:
+    ../postman/collections/Vehicle Service QA Testing Collection: 60681317-c23dcaa1-09f1-45b6-b2ea-30d66a27f7ee
+    ../postman/collections/Vehicle Service Collection: 60681333-269c3426-3900-4e50-ac3e-ff9adf52d0c6
+  specs:
+    ../postman/specs/Vehicle Service Spec/index.yaml: 4c5a4894-85d0-44f6-920c-7548be627c52
+  environments:
+    ../postman/environments/Mock Environment.environment.yaml: 60681317-fc301398-ab2e-49ac-af5e-b3d9bfc16491
